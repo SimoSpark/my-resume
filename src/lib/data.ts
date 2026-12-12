@@ -51,6 +51,12 @@ export const t = {
       label: 'Education',
       items: [
         {
+          institution: 'Faculty of Applied Sciences – Ouarzazate (Ibn Zohr University)',
+          degree: 'Licence, Artificial Intelligence and Software Engineering (IAIL) – In Progress',
+          period: '2026 – 2027',
+          note: 'Software development, artificial intelligence and machine learning, mobile and advanced web development, Java and Java EE, image processing and computer vision, and DevOps practices.',
+        },
+        {
           institution: 'École Supérieure de Technologie — Guelmim',
           degree: 'DUT, Computer Engineering (Génie Informatique)',
           period: '2023 – 2025',
@@ -157,6 +163,12 @@ export const t = {
     education: {
       label: 'Ausbildung',
       items: [
+        {
+          institution: 'Faculty of Applied Sciences – Ouarzazate (Ibn Zohr University)',
+          degree: 'Licence in Künstlicher Intelligenz und Software Engineering (IAIL) – Laufendes Studium',
+          period: '2026 – 2027',
+          note: 'Softwareentwicklung, künstliche Intelligenz und maschinelles Lernen, mobile und fortgeschrittene Webentwicklung, Java und Java EE, Bildverarbeitung und Computer Vision sowie DevOps-Praktiken.',
+        },
         {
           institution: 'École Supérieure de Technologie — Guelmim',
           degree: 'DUT, Informatikingenieurwesen (Génie Informatique)',
