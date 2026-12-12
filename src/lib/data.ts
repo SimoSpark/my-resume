@@ -7,12 +7,12 @@ export const t = {
     email: 'mohamedoukhajou@gmail.com',
     github: 'github.com/SimoSpark',
     linkedin: 'linkedin.com/in/mohamed-oukhajou-9183a8295',
-    location: 'Kelaat M\'Gouna, Morocco',
+    location: 'Ouarzazate, Morocco',
     available: 'Open to internship opportunities',
 
     profile: {
       label: 'Profile',
-      text: 'Computer Engineering graduate (DUT) with practical experience in full-stack web development gained through internships and real-world projects. Skilled in React, Next.js and TypeScript, with hands-on experience working with PostgreSQL and MySQL. Interested in modern web technologies and AI-powered applications, with a strong focus on building and understanding modern software systems.',
+      text: 'Computer Engineering graduate (DUT) currently pursuing a degree in Artificial Intelligence and Software Engineering. Experienced in full-stack web development through internships and practical projects, with hands-on experience in React, Next.js, TypeScript, PostgreSQL and MySQL. Currently expanding my knowledge of Machine Learning, Java, mobile development and advanced software engineering, with an interest in building practical, intelligent software solutions.',
     },
 
     experience: {
@@ -132,12 +132,12 @@ export const t = {
     email: 'mohamedoukhajou@gmail.com',
     github: 'github.com/SimoSpark',
     linkedin: 'linkedin.com/in/mohamed-oukhajou-9183a8295',
-    location: 'Kelaat M\'Gouna, Marokko',
+    location: 'Ouarzazate, Marokko',
     available: 'Offen für Praktikumsangebote',
 
     profile: {
       label: 'Profil',
-      text: 'Absolvent eines DUT-Studiengangs im Bereich Informatik mit praktischer Erfahrung in der Full-Stack-Webentwicklung, gesammelt durch Praktika und praxisnahe Projekte. Erfahren im Umgang mit React, Next.js und TypeScript sowie mit PostgreSQL und MySQL. Interessiert an modernen Webtechnologien und KI-gestützten Anwendungen, mit einem starken Fokus auf die Entwicklung und das Verständnis moderner Softwaresysteme.',
+      text: 'Absolvent eines Diplôme Universitaire de Technologie (DUT) im Bereich Informatik und derzeit Student im Bereich Künstliche Intelligenz und Softwaretechnik. Praktische Erfahrung in der Full-Stack-Webentwicklung durch Praktika und eigene Projekte sowie Kenntnisse in React, Next.js, TypeScript, PostgreSQL und MySQL. Derzeit erweitere ich meine Kenntnisse in Machine Learning, Java, mobiler Entwicklung und moderner Softwaretechnik mit dem Ziel, praxisorientierte und intelligente Softwarelösungen zu entwickeln.',
     },
 
     experience: {
