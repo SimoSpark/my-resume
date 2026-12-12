@@ -1,7 +1,7 @@
 'use client'
 import Image from 'next/image'
 import { Lang, t } from '@/lib/data'
-import { Mail, Github, Linkedin, Phone, MapPin, Moon, Sun, Download, Globe } from 'lucide-react'
+import { Mail, Github, Linkedin, Phone, MapPin, Moon, Sun, Download, Globe, ArrowUpRight } from 'lucide-react'
 import CommandMenu from './CommandMenu'
 
 interface Props {
@@ -218,6 +218,18 @@ export default function CV({ lang, setLang, dark, toggleDark }: Props) {
                     >
                       {job.company}
                     </span>
+                    {job.url && (
+                      <a
+                        href={job.url}
+                        className="external-link no-print"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={job.urlLabel}
+                        title={job.urlLabel}
+                      >
+                        <ArrowUpRight size={12} aria-hidden="true" />
+                      </a>
+                    )}
                     <span
                       style={{
                         color: 'var(--fg-faint)',

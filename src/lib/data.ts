@@ -20,6 +20,8 @@ export const t = {
       items: [
         {
           company: 'Modoock Solutions',
+          url: 'https://www.modoock.com/health',
+          urlLabel: 'Visit Modoock Health (opens in a new tab)',
           role: 'Full Stack Developer Intern — PFA',
           period: 'Apr 2025 – Sep 2025',
           location: 'Marrakech, Morocco',
@@ -133,6 +135,8 @@ export const t = {
       items: [
         {
           company: 'Modoock Solutions',
+          url: 'https://www.modoock.com/health',
+          urlLabel: 'Modoock Health besuchen (öffnet in neuem Tab)',
           role: 'Full Stack Entwickler Praktikant — PFA',
           period: 'Apr 2025 – Sep 2025',
           location: 'Marrakesch, Marokko',

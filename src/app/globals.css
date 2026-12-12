@@ -75,6 +75,40 @@ a:hover { text-decoration: underline; }
   font-size: 13.5px;
 }
 
+/* Outlined arrow icon linking to an external site */
+.external-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-left: 8px;
+  vertical-align: middle;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--fg-muted);
+  transition: color 0.2s, border-color 0.2s;
+}
+/* Extends the clickable area to 44px without affecting layout */
+.external-link::after {
+  content: '';
+  position: absolute;
+  inset: -13px;
+}
+.external-link svg { transition: transform 0.2s; }
+.external-link:hover,
+.external-link:focus-visible {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.external-link:hover svg,
+.external-link:focus-visible svg { transform: translate(1px, -1px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .external-link svg { transition: none; }
+}
+
 /* Phones and touch devices: finger-sized controls, and a button instead of the Ctrl+J hint */
 .menu-button { display: none; }
 
