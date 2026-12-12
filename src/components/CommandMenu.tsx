@@ -174,7 +174,7 @@ export default function CommandMenu({ lang, setLang, dark, toggleDark }: Props) 
 
   return (
     <div
-      className="no-print"
+      className="no-print pt-[8vh] sm:pt-[14vh]"
       onClick={close}
       style={{
         position: 'fixed',
@@ -185,7 +185,6 @@ export default function CommandMenu({ lang, setLang, dark, toggleDark }: Props) 
         display: 'flex',
         justifyContent: 'center',
         alignItems: 'flex-start',
-        paddingTop: '14vh',
       }}
     >
       <div
@@ -215,6 +214,7 @@ export default function CommandMenu({ lang, setLang, dark, toggleDark }: Props) 
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={onInputKeyDown}
+            className="min-w-0 text-ellipsis text-base sm:text-[15px]"
             placeholder="Search — try “linkedin” or “github”…"
             style={{
               flex: 1,
@@ -222,13 +222,12 @@ export default function CommandMenu({ lang, setLang, dark, toggleDark }: Props) 
               outline: 'none',
               background: 'transparent',
               color: 'var(--fg)',
-              fontSize: '15px',
               fontFamily: 'IBM Plex Mono, monospace',
             }}
           />
         </div>
 
-        <div style={{ maxHeight: '320px', overflowY: 'auto', padding: '6px' }}>
+        <div className="max-h-[min(320px,50vh)] sm:max-h-[320px]" style={{ overflowY: 'auto', padding: '6px' }}>
           {filtered.length === 0 && (
             <div style={{ padding: '18px 12px', color: 'var(--fg-faint)', fontSize: '13px' }}>
               No results.
@@ -238,6 +237,7 @@ export default function CommandMenu({ lang, setLang, dark, toggleDark }: Props) 
             <button
               key={cmd.id}
               onClick={() => run(cmd)}
+              className="touch-target"
               onMouseEnter={() => setHighlighted(i)}
               style={{
                 width: '100%',

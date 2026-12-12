@@ -75,6 +75,27 @@ a:hover { text-decoration: underline; }
   font-size: 13.5px;
 }
 
+/* Phones and touch devices: finger-sized controls, and a button instead of the Ctrl+J hint */
+.menu-button { display: none; }
+
+@media screen and (max-width: 639px), screen and (pointer: coarse) {
+  .touch-target {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .shortcut-hint { display: none; }
+  .menu-button {
+    display: block;
+    margin: 0 auto 28px;
+    padding: 0 16px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    color: var(--fg-muted);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+  }
+}
+
 /* Print */
 @media print {
   body { font-size: 11px; }

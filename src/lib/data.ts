@@ -165,7 +165,7 @@ export const t = {
       items: [
         {
           institution: 'Faculty of Applied Sciences – Ouarzazate (Ibn Zohr University)',
-          degree: 'Licence in Künstlicher Intelligenz und Software Engineering (IAIL) – Laufendes Studium',
+          degree: 'Bachelorstudium (Licence), Künstliche Intelligenz und Software Engineering (IAIL) – laufend',
           period: '2026 – 2027',
           note: 'Softwareentwicklung, künstliche Intelligenz und maschinelles Lernen, mobile und fortgeschrittene Webentwicklung, Java und Java EE, Bildverarbeitung und Computer Vision sowie DevOps-Praktiken.',
         },
