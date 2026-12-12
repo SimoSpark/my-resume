@@ -2,7 +2,7 @@ export type Lang = 'en' | 'de'
 
 export const t = {
   en: {
-    title: 'Full Stack Developer',
+    title: 'Full-Stack Developer | AI & Software Engineering Student',
     phone: '+212 671 599 936',
     email: 'mohamedoukhajou@gmail.com',
     github: 'github.com/SimoSpark',
@@ -115,7 +115,7 @@ export const t = {
   },
 
   de: {
-    title: 'Full Stack Entwickler',
+    title: 'Full-Stack Developer | Student der Künstlichen Intelligenz und Softwaretechnik',
     phone: '+212 671 599 936',
     email: 'mohamedoukhajou@gmail.com',
     github: 'github.com/SimoSpark',
