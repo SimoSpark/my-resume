@@ -94,11 +94,20 @@ export const t = {
       label: 'Projects',
       items: [
         {
+          name: 'Kasbah Abdou — Hospitality & Tourism Website',
+          period: 'Jun 2026 – Present',
+          desc: 'Developed a responsive website for our family’s Kasbah in Kelaat M\'Gouna, showcasing its rooms, hospitality services, and tourism experiences. Organized and optimized an outdated photo collection to improve image quality and website presentation.',
+          stack: 'HTML5 · CSS3 · JavaScript (Vanilla JS) · Responsive Web Design',
+          url: 'https://abdoutrek.vercel.app/',
+          urlLabel: 'Visit Kasbah Abdou (opens in a new tab)',
+        },
+        {
           name: 'Triply',
           period: 'Jan 2026',
           desc: 'Modern frontend travel planning application for discovering destinations and organising travel ideas, built with a focus on responsive UI, reusable React components and interactive user experiences.',
           stack: 'React.js · Next.js · TypeScript · Tailwind CSS · Framer Motion',
           url: 'https://triply-six-red.vercel.app/',
+          urlLabel: 'Visit Triply (opens in a new tab)',
         },
         {
           name: 'Appointment Platform (PFE)',
@@ -106,6 +115,7 @@ export const t = {
           desc: 'Centralised web application for booking appointments across healthcare, education and home services. Intuitive interface with full user and service management.',
           stack: 'React.js · Next.js · TailwindCSS · Hygraph · Descope',
           url: 'https://final-project-estg-r8n8.vercel.app/',
+          urlLabel: 'Visit Appointment Platform (opens in a new tab)',
         },
       ],
     },
@@ -209,11 +219,20 @@ export const t = {
       label: 'Projekte',
       items: [
         {
+          name: 'Kasbah Abdou — Website für Gastgewerbe & Tourismus',
+          period: 'Jun 2026 – heute',
+          desc: 'Entwicklung einer responsiven Website für unsere Familien-Kasbah in Kelaat M\'Gouna, mit Präsentation der Zimmer, Gastfreundschaft und touristischen Angeboten. Eine veraltete Fotosammlung wurde organisiert und optimiert, um die Bildqualität und den Webauftritt zu verbessern.',
+          stack: 'HTML5 · CSS3 · JavaScript (Vanilla JS) · Responsives Webdesign',
+          url: 'https://abdoutrek.vercel.app/',
+          urlLabel: 'Kasbah Abdou besuchen (öffnet in neuem Tab)',
+        },
+        {
           name: 'Triply',
           period: 'Jan 2026',
           desc: 'Moderne Frontend-Anwendung zur Reiseplanung für das Entdecken von Reisezielen und das Organisieren von Reiseideen, mit Fokus auf responsives UI, wiederverwendbare React-Komponenten und interaktive Nutzererlebnisse.',
           stack: 'React.js · Next.js · TypeScript · Tailwind CSS · Framer Motion',
           url: 'https://triply-six-red.vercel.app/',
+          urlLabel: 'Triply besuchen (öffnet in neuem Tab)',
         },
         {
           name: 'Terminbuchungsplattform (PFE)',
@@ -221,6 +240,7 @@ export const t = {
           desc: 'Zentralisierte Webanwendung zur Terminbuchung in den Bereichen Gesundheit, Bildung und Haushaltsdienstleistungen. Intuitive Oberfläche mit vollständiger Benutzer- und Dienstverwaltung.',
           stack: 'React.js · Next.js · TailwindCSS · Hygraph · Descope',
           url: 'https://final-project-estg-r8n8.vercel.app/',
+          urlLabel: 'Terminbuchungsplattform besuchen (öffnet in neuem Tab)',
         },
       ],
     },

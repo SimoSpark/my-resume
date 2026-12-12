@@ -145,12 +145,12 @@ export default function CV({ lang, setLang, dark, toggleDark }: Props) {
           {/* Photo */}
           <div className="h-36 w-36 sm:h-[190px] sm:w-[190px]" style={{ borderRadius: '6px', overflow: 'hidden', flexShrink: 0, border: '1px solid var(--border)' }}>
             <Image
-              src="/oukhajou.jpeg"
+              src="/oukhajou.png"
               alt="Mohamed Oukhajou"
               width={190}
               height={190}
               priority
-              style={{ objectFit: 'cover', display: 'block', width: '100%', height: '100%' }}
+              style={{ objectFit: 'cover', objectPosition: 'top', display: 'block', width: '100%', height: '100%' }}
             />
           </div>
 
@@ -344,9 +344,10 @@ export default function CV({ lang, setLang, dark, toggleDark }: Props) {
                   {proj.url ? (
                     <a
                       href={proj.url}
-                      className="-my-2.5 py-2.5"
+                      className="project-link -my-2.5 flex items-baseline py-2.5"
                       target="_blank"
                       rel="noopener noreferrer"
+                      title={proj.urlLabel}
                       style={{
                         fontWeight: 600,
                         fontSize: '14.5px',
@@ -357,6 +358,9 @@ export default function CV({ lang, setLang, dark, toggleDark }: Props) {
                       onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.color = 'var(--fg)')}
                     >
                       {proj.name}
+                      <span className="external-link no-print shrink-0 self-center">
+                        <ArrowUpRight size={12} aria-hidden="true" />
+                      </span>
                     </a>
                   ) : (
                     <span style={{ fontWeight: 600, fontSize: '14.5px', color: 'var(--fg)' }}>{proj.name}</span>

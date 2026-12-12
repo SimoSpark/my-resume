@@ -98,12 +98,16 @@ a:hover { text-decoration: underline; }
 }
 .external-link svg { transition: transform 0.2s; }
 .external-link:hover,
-.external-link:focus-visible {
+.external-link:focus-visible,
+.project-link:hover .external-link,
+.project-link:focus-visible .external-link {
   color: var(--accent);
   border-color: var(--accent);
 }
 .external-link:hover svg,
-.external-link:focus-visible svg { transform: translate(1px, -1px); }
+.external-link:focus-visible svg,
+.project-link:hover .external-link svg,
+.project-link:focus-visible .external-link svg { transform: translate(1px, -1px); }
 
 @media (prefers-reduced-motion: reduce) {
   .external-link svg { transition: none; }
